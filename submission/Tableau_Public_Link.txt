@@ -1,0 +1,6 @@
+NYC Airbnb Market Intelligence | 2019
+
+Tableau Public:
+https://public.tableau.com/views/NYC_Airbnb_Market_Intelligence_2019/NYCAirbnbMarketDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+Author: Amirreza Akbari
